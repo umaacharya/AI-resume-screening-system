@@ -1,0 +1,69 @@
+.stApp {
+    background: #1565C0;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+
+h2 {
+    color: white;
+    font-size: 25px;
+}
+
+
+h3 {
+    color: #123203;
+    font-size: 25px;
+}
+
+
+p {
+    font-size: 20px;
+    color: white;
+    text-align: center;
+}
+
+.stFileUploader {
+    background-color:rgb(32, 32, 147);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+
+.stButton > button {
+    background-color: #062d7b;
+    color:rgb(179, 210, 221);
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+}
+
+.stButton > button:hover {
+    background-color: #45a049;
+}
+
+
+textarea {
+    background: white;
+    color: black;
+    border-radius: 10px;
+}
+
+.stSuccess {
+    border-radius: 10px;
+}
+/* Sidebar background */
+section[data-testid="stSidebar"] {
+    background-color: #011728;
+}
+
+/* Sidebar text (app, Recruiter, Student) */
+section[data-testid="stSidebar"] * {
+    color: white !important;
+}
